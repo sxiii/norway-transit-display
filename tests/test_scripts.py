@@ -32,7 +32,7 @@ class EnturScriptTests(unittest.TestCase):
 class NormalizerTests(unittest.TestCase):
     def test_joins_vehicle_and_departure_by_service_journey(self):
         module = load_script("normalize_display", "normalize_display.py")
-        now = datetime(2026, 11, 6, 12, 0, tzinfo=timezone.utc)
+        now = datetime(2026, 11, 6, 12, 0, tzinfo=UTC)
         vehicles = {
             "collected_at": "2026-11-06T11:59:00+00:00",
             "results": {
@@ -93,7 +93,7 @@ class NormalizerTests(unittest.TestCase):
 
     def test_marks_old_positions_stale_and_keeps_unmatched_vehicles(self):
         module = load_script("normalize_display", "normalize_display.py")
-        now = datetime(2026, 11, 6, 12, 0, tzinfo=timezone.utc)
+        now = datetime(2026, 11, 6, 12, 0, tzinfo=UTC)
         vehicles = {"results": {"VYX": {"vehicles": [{
             "vehicleId": "bus-1",
             "lastUpdated": "2026-11-06T11:50:00+00:00",
