@@ -1,7 +1,7 @@
 import importlib.util
 import json
 import unittest
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -9,8 +9,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def load_script(name: str, filename: str):
     spec = importlib.util.spec_from_file_location(name, ROOT / "scripts" / filename)
+    if spec is None or spec.loader is None:
+        raise ImportError(f"Could not load script {filename}")
     module = importlib.util.module_from_spec(spec)
-    assert spec and spec.loader
     spec.loader.exec_module(module)
     return module
 
