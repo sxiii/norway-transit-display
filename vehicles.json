@@ -1,0 +1,272 @@
+{
+  "collected_at": "2026-11-06T01:17:04.833466+00:00",
+  "source": "https://api.entur.io/realtime/v2/vehicles/graphql",
+  "results": {
+    "VYG": {
+      "http_status": 200,
+      "vehicles": [
+        {
+          "vehicleId": "605-2026-11-05",
+          "originName": null,
+          "destinationName": "Bergen",
+          "mode": "RAIL",
+          "lastUpdated": "2026-11-06T01:16:44.144Z",
+          "delay": 444.0,
+          "location": {
+            "latitude": 60.698206,
+            "longitude": 8.965182
+          },
+          "serviceJourney": {
+            "id": "VYG:ServiceJourney:605-LOD_444356-R"
+          }
+        },
+        {
+          "vehicleId": "606-2026-11-05",
+          "originName": null,
+          "destinationName": "Oslo S",
+          "mode": "RAIL",
+          "lastUpdated": "2026-11-06T01:16:43.911Z",
+          "delay": 1.0,
+          "location": {
+            "latitude": 60.510868,
+            "longitude": 7.843232
+          },
+          "serviceJourney": {
+            "id": "VYG:ServiceJourney:606-BRG_481554-R"
+          }
+        },
+        {
+          "vehicleId": "139-2026-11-06",
+          "originName": null,
+          "destinationName": "Halden",
+          "mode": "RAIL",
+          "lastUpdated": "2026-11-06T01:10:09.125Z",
+          "delay": 0.0,
+          "location": {
+            "latitude": 59.121377,
+            "longitude": 11.389857
+          },
+          "serviceJourney": {
+            "id": "VYG:ServiceJourney:139_443138-R"
+          }
+        },
+        {
+          "vehicleId": "1838-2026-11-06",
+          "originName": null,
+          "destinationName": "Voss",
+          "mode": "RAIL",
+          "lastUpdated": "2026-11-06T01:16:39.337Z",
+          "delay": 0.0,
+          "location": {
+            "latitude": 60.62875,
+            "longitude": 6.404444
+          },
+          "serviceJourney": {
+            "id": "VYG:ServiceJourney:1838_456880-R"
+          }
+        },
+        {
+          "vehicleId": "2281-2026-11-06",
+          "originName": null,
+          "destinationName": "Drammen",
+          "mode": "RAIL",
+          "lastUpdated": "2026-11-06T01:16:40.254Z",
+          "delay": 0.0,
+          "location": {
+            "latitude": 59.741777,
+            "longitude": 10.177032
+          },
+          "serviceJourney": {
+            "id": "VYG:ServiceJourney:2281_831397-R"
+          }
+        }
+      ]
+    },
+    "VYX": {
+      "http_status": 200,
+      "vehicles": [
+        {
+          "vehicleId": "VYX:VehicleRef:4742271",
+          "originName": null,
+          "destinationName": "Fredrikstad",
+          "mode": "BUS",
+          "lastUpdated": "2026-11-06T01:16:39.723Z",
+          "delay": 140.0,
+          "location": {
+            "latitude": 59.894245,
+            "longitude": 10.803892
+          },
+          "serviceJourney": {
+            "id": "VYX:ServiceJourney:2bf113af02c5c7f69408ada117c649279fefb8cd"
+          }
+        },
+        {
+          "vehicleId": "VYX:VehicleRef:5250036",
+          "originName": null,
+          "destinationName": null,
+          "mode": "COACH",
+          "lastUpdated": "2026-11-06T01:16:42.721Z",
+          "delay": 36.0,
+          "location": {
+            "latitude": 61.771576,
+            "longitude": 9.542818
+          },
+          "serviceJourney": {
+            "id": "VYX:ServiceJourney:10b2da09099a05a698f1534854be39662bd71ea9"
+          }
+        },
+        {
+          "vehicleId": "VYX:VehicleRef:5161868",
+          "originName": null,
+          "destinationName": "Oslo",
+          "mode": "COACH",
+          "lastUpdated": "2026-11-06T01:10:55.681Z",
+          "delay": 861.0,
+          "location": {
+            "latitude": 59.90864,
+            "longitude": 10.755715
+          },
+          "serviceJourney": {
+            "id": "VYX:ServiceJourney:f8c283ed438ff0f6ef82e33d98e39f9dd138987a"
+          }
+        },
+        {
+          "vehicleId": "VYX:VehicleRef:4751338",
+          "originName": null,
+          "destinationName": "Oslo lufthavn",
+          "mode": "BUS",
+          "lastUpdated": "2026-11-06T01:16:35.878Z",
+          "delay": 0.0,
+          "location": {
+            "latitude": 59.423676,
+            "longitude": 10.672544
+          },
+          "serviceJourney": {
+            "id": "VYX:ServiceJourney:d44b33973888d082cc1bbd2bbc9d7ed7b306bb0a"
+          }
+        },
+        {
+          "vehicleId": "VYX:VehicleRef:5285721",
+          "originName": null,
+          "destinationName": null,
+          "mode": "COACH",
+          "lastUpdated": "2026-11-06T01:16:33.404Z",
+          "delay": 1401.0,
+          "location": {
+            "latitude": 58.735565,
+            "longitude": 9.036906
+          },
+          "serviceJourney": {
+            "id": "VYX:ServiceJourney:6ec31307192c31ade697049aad0b47707c20687e"
+          }
+        },
+        {
+          "vehicleId": "VYX:VehicleRef:5252832",
+          "originName": null,
+          "destinationName": "Oslo",
+          "mode": "COACH",
+          "lastUpdated": "2026-11-06T01:16:34.138Z",
+          "delay": 0.0,
+          "location": {
+            "latitude": 61.611874,
+            "longitude": 9.71098
+          },
+          "serviceJourney": {
+            "id": "VYX:ServiceJourney:e7050fb14862fc8366b9650e0a8bffd1218e2c33"
+          }
+        },
+        {
+          "vehicleId": "VYX:VehicleRef:5272173",
+          "originName": null,
+          "destinationName": "Oslo",
+          "mode": "COACH",
+          "lastUpdated": "2026-11-06T01:16:41.042Z",
+          "delay": 1172.0,
+          "location": {
+            "latitude": 60.698452,
+            "longitude": 8.952951
+          },
+          "serviceJourney": {
+            "id": "VYX:ServiceJourney:d054f1b54893ccb7d76cd496368629ed26c2b485"
+          }
+        },
+        {
+          "vehicleId": "VYX:VehicleRef:5250542",
+          "originName": null,
+          "destinationName": "Ålesund",
+          "mode": "COACH",
+          "lastUpdated": "2026-11-06T01:16:48.35Z",
+          "delay": 554.0,
+          "location": {
+            "latitude": 61.719143,
+            "longitude": 9.538547
+          },
+          "serviceJourney": {
+            "id": "VYX:ServiceJourney:91e8ec0f3812807cd3acf41343c110f2f35bd2a5"
+          }
+        },
+        {
+          "vehicleId": "VYX:VehicleRef:5132077",
+          "originName": null,
+          "destinationName": null,
+          "mode": "COACH",
+          "lastUpdated": "2026-11-06T01:16:33.849Z",
+          "delay": 927.0,
+          "location": {
+            "latitude": 61.670624,
+            "longitude": 9.568058
+          },
+          "serviceJourney": {
+            "id": "VYX:ServiceJourney:d6c6a975cc582abc2f08aa2384aa85d09f04d353"
+          }
+        },
+        {
+          "vehicleId": "VYX:VehicleRef:5285724",
+          "originName": null,
+          "destinationName": "Ørsta",
+          "mode": "COACH",
+          "lastUpdated": "2026-11-06T01:16:30.627Z",
+          "delay": 103.0,
+          "location": {
+            "latitude": 62.17387,
+            "longitude": 6.047297
+          },
+          "serviceJourney": {
+            "id": "VYX:ServiceJourney:a8a37ef278997aecf0b5070c54e3a8b385f5f0a2"
+          }
+        },
+        {
+          "vehicleId": "VYX:VehicleRef:5253358",
+          "originName": null,
+          "destinationName": "Førde",
+          "mode": "COACH",
+          "lastUpdated": "2026-11-06T01:16:29.277Z",
+          "delay": 0.0,
+          "location": {
+            "latitude": 60.702137,
+            "longitude": 8.93887
+          },
+          "serviceJourney": {
+            "id": "VYX:ServiceJourney:ba23e33e3c16d40a777b17d1ad3f0e6c6fd68395"
+          }
+        },
+        {
+          "vehicleId": "VYX:VehicleRef:5256450",
+          "originName": null,
+          "destinationName": "Oslo (Lysaker)",
+          "mode": "COACH",
+          "lastUpdated": "2026-11-06T01:16:33.116Z",
+          "delay": 255.0,
+          "location": {
+            "latitude": 59.909164,
+            "longitude": 10.714512
+          },
+          "serviceJourney": {
+            "id": "VYX:ServiceJourney:458feffe83f1bb4a431b63ff3d63cb792416d438"
+          }
+        }
+      ]
+    }
+  },
+  "errors": {}
+}
